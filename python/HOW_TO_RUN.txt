@@ -1,0 +1,10 @@
+BTC 5min bot - run on this PC (no Python needed)
+
+1. For live trading: create a file named .env with:
+   PRIVATE_KEY=your_private_key_here
+
+2. Run: btc5min.exe  (Windows) or ./btc5min  (Mac/Linux)
+
+3. To change settings: edit config.py in this folder, then run again.
+
+Log file: btc_5min_sim.log
